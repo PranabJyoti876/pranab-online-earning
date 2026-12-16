@@ -1,10 +1,42 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="as">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pranab AI Tools</title>
+
+<!-- Primary SEO Meta Tags -->
+<title>Pranab AI Tools & Best Amazon Deals | Online Earning Hub</title>
+<meta name="title" content="Pranab AI Tools & Best Amazon Deals | Online Earning Hub">
+<meta name="description" content="Explore top AI tools like ChatGPT, Gemini, Canva, CapCut and find the best Amazon India deals, gadgets, and online offers in one place. আপোনাৰ AI আৰু স্মাৰ্ট শ্বপিং জগতলৈ স্বাগতম।">
+<meta name="keywords" content="Pranab AI Tools, Pranab Online Earning, Best Amazon Deals India, Free AI Tools Assamese, ChatGPT, Gemini, Canva AI, Online Shopping Offers">
+<meta name="author" content="Pranab Jyoti">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://pranabjyoti876.github.io/pranab-online-earning/">
+
+<!-- Open Graph / Facebook / WhatsApp Preview Tags -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pranabjyoti876.github.io/pranab-online-earning/">
+<meta property="og:title" content="🚀 Pranab AI Tools & Best Amazon Deals">
+<meta property="og:description" content="সকলো জনপ্ৰিয় AI টুলছ (ChatGPT, Gemini, Canva) আৰু শ্ৰেষ্ঠ Amazon অফাৰ এতিয়া একেটা প্লেটফৰ্মত।">
+
+<!-- Twitter Card Tags -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://pranabjyoti876.github.io/pranab-online-earning/">
+<meta property="twitter:title" content="🚀 Pranab AI Tools & Best Amazon Deals">
+<meta property="twitter:description" content="সকলো জনপ্ৰিয় AI টুলছ (ChatGPT, Gemini, Canva) আৰু শ্ৰেষ্ঠ Amazon অফাৰ এতিয়া একেটা প্লেটফৰ্মত।">
+
+<!-- Structured Data (Schema.org for Google Search) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Pranab AI Tools & Deals",
+  "url": "https://pranabjyoti876.github.io/pranab-online-earning/",
+  "description": "All AI Tools and Best Amazon Affiliate Deals in One Place",
+  "inLanguage": ["as", "en"]
+}
+</script>
+
 <style>
 *{box-sizing:border-box}
 body{
@@ -18,21 +50,30 @@ background:linear-gradient(135deg,#075985,#6d28d9);
 padding:40px 15px;
 text-align:center;
 }
-header h1{font-size:32px}
+header h1{font-size:32px;margin-bottom:8px;}
+header p{margin:5px 0;opacity:0.9;}
 .search{
 width:90%;
+max-width:700px;
+display:block;
 padding:15px;
-margin:20px 5%;
-border:0;
+margin:25px auto;
+border:1px solid #334766;
 border-radius:12px;
 font-size:16px;
+background:#17243b;
+color:white;
 }
-h2{text-align:center;color:#38bdf8}
+.search::placeholder{color:#94a3b8;}
+h2{text-align:center;color:#38bdf8;margin-top:35px;}
+.amazon-heading{color:#fbbf24;}
 .container{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
 gap:18px;
 padding:20px;
+max-width:1100px;
+margin:0 auto;
 }
 .card{
 background:#17243b;
@@ -40,8 +81,21 @@ padding:25px;
 border-radius:16px;
 text-align:center;
 border:1px solid #334766;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+transition:transform 0.2s;
 }
-.card h3{color:#38bdf8}
+.card:hover{
+transform:translateY(-4px);
+border-color:#38bdf8;
+}
+.amazon-card:hover{
+border-color:#f59e0b;
+}
+.card h3{color:#38bdf8;margin-top:0;}
+.amazon-card h3{color:#fbbf24;}
+.card p{color:#cbd5e1;font-size:14px;line-height:1.5;margin-bottom:18px;}
 .card a{
 display:inline-block;
 background:#0ea5e9;
@@ -49,65 +103,137 @@ color:white;
 padding:12px 22px;
 border-radius:9px;
 text-decoration:none;
+font-weight:bold;
 }
-footer{text-align:center;padding:25px;color:#aaa}
+.card a:hover{background:#0284c7;}
+.card a.amazon-btn{
+background:#f59e0b;
+color:#080f20;
+}
+.card a.amazon-btn:hover{background:#d97706;}
+footer{
+text-align:center;
+padding:30px 20px;
+color:#94a3b8;
+border-top:1px solid #1e293b;
+margin-top:40px;
+font-size:14px;
+}
+.disclosure{
+max-width:750px;
+margin:0 auto 15px auto;
+font-size:12px;
+color:#64748b;
+line-height:1.5;
+}
 </style>
 </head>
 <body>
 
 <header>
-<h1>🚀 Pranab AI Tools</h1>
-<p>All AI Tools in One Place</p>
-<p>আপোনাৰ AI জগতলৈ স্বাগতম</p>
+<h1>🚀 Pranab AI Tools & Deals</h1>
+<p>All AI Tools & Best Amazon Offers in One Place</p>
+<p>আপোনাৰ AI আৰু স্মাৰ্ট শ্বপিং জগতলৈ স্বাগতম</p>
 </header>
 
-<input class="search" id="search"
-placeholder="Search AI Tools..."
+<main>
+<input class="search" id="search" aria-label="Search AI Tools or Amazon Products"
+placeholder="Search AI Tools or Amazon Products..."
 oninput="searchTools()">
 
+<!-- Amazon Affiliate Products Section -->
+<section aria-label="Amazon Deals">
+<h2 class="amazon-heading">🛒 Best Amazon Deals & Offers</h2>
+
+<div class="container" id="deals">
+
+<article class="card amazon-card">
+<div>
+<h3>🔥 Amazon Special Offer</h3>
+<p>দৈনন্দিন ব্যৱহাৰৰ বাবে উৎকৃষ্ট মানৰ সামগ্ৰী। এতিয়াই Amazon-ত বৰ্তমানৰ দাম আৰু অফাৰ চাওক।</p>
+</div>
+<a href="https://link.amazon/B0hxF2TSs" target="_blank" rel="nofollow noopener sponsored" class="amazon-btn">Amazon-ত কিনক</a>
+</article>
+
+<article class="card amazon-card">
+<div>
+<h3>🎧 Best Wireless Earbuds</h3>
+<p>উন্নত বেটাৰী বেকআপ আৰু আকৰ্ষণীয় ডিজাইনৰ সৈতে বাজেটৰ ভিতৰত শ্ৰেষ্ঠ গেজেট।</p>
+</div>
+<a href="আপোনাৰ_AMAZON_AFFILIATE_লিংক_ইয়াত_দিয়ক" target="_blank" rel="nofollow noopener sponsored" class="amazon-btn">Amazon-ত দাম চাওক</a>
+</article>
+
+<article class="card amazon-card">
+<div>
+<h3>⌚ Smart Watch & Gadgets</h3>
+<p>ফিটনেছ ট্ৰেকিং আৰু স্মাৰ্ট ফিচাৰযুক্ত জনপ্ৰিয় স্মাৰ্টৱাচ এতিয়া বিশেষ ৰেহাইত।</p>
+</div>
+<a href="আপোনাৰ_AMAZON_AFFILIATE_লিংক_ইয়াত_দিয়ক" target="_blank" rel="nofollow noopener sponsored" class="amazon-btn">Amazon-ত দাম চাওক</a>
+</article>
+
+</div>
+</section>
+
+<!-- AI Tools Section -->
+<section aria-label="AI Tools">
 <h2>✨ Explore AI Tools</h2>
 
 <div class="container" id="tools">
 
-<div class="card">
+<article class="card">
+<div>
 <h3>🤖 ChatGPT</h3>
 <p>AI Chat Assistant</p>
-<a href="https://chatgpt.com/">Open Tool</a>
 </div>
+<a href="https://chatgpt.com/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
-<div class="card">
+<article class="card">
+<div>
 <h3>💎 Gemini</h3>
 <p>Google AI Assistant</p>
-<a href="https://gemini.google.com/">Open Tool</a>
 </div>
+<a href="https://gemini.google.com/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
-<div class="card">
+<article class="card">
+<div>
 <h3>🎨 Canva</h3>
 <p>AI Design Tools</p>
-<a href="https://www.canva.com/">Open Tool</a>
 </div>
+<a href="https://www.canva.com/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
-<div class="card">
+<article class="card">
+<div>
 <h3>🧠 Copilot</h3>
 <p>AI Smart Assistant</p>
-<a href="https://copilot.microsoft.com/">Open Tool</a>
 </div>
+<a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
-<div class="card">
+<article class="card">
+<div>
 <h3>🎬 CapCut</h3>
 <p>AI Video Editing</p>
-<a href="https://www.capcut.com/">Open Tool</a>
 </div>
+<a href="https://www.capcut.com/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
-<div class="card">
+<article class="card">
+<div>
 <h3>🖼️ Adobe Express</h3>
 <p>AI Photo Design</p>
-<a href="https://www.adobe.com/express/">Open Tool</a>
 </div>
+<a href="https://www.adobe.com/express/" target="_blank" rel="noopener">Open Tool</a>
+</article>
 
 </div>
+</section>
+</main>
 
 <footer>
+<p class="disclosure"><strong>Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. এই ৱেবছাইটত থকা কিছুমান লিংক Amazon Affiliate লিংক, যাৰ জৰিয়তে আপুনি সামগ্ৰী ক্ৰয় কৰিলে কোনো অতিৰিক্ত খৰচ নোহোৱাকৈ আমাৰ সামান্য উপাৰ্জন হয়।</p>
 <p>© 2026 Pranab AI Tools</p>
 <p>Made with ❤️</p>
 </footer>
@@ -116,11 +242,10 @@ oninput="searchTools()">
 function searchTools(){
 let value=document.getElementById("search").value.toLowerCase();
 document.querySelectorAll(".card").forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(value)?"block":"none";
+card.style.display=card.innerText.toLowerCase().includes(value)?"flex":"none";
 });
 }
 </script>
 
 </body>
 </html>
-
